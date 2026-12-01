@@ -790,11 +790,20 @@ html, body {
 .hero-title-brand {
   display: inline;
 }
+#slide-902-layer-2 .hero-title-prefix {
+  font-family: "Playfair Display", "Palatino Linotype", Georgia, serif !important;
+}
+#slide-902-layer-2 .hero-title-brand {
+  font-family: "Playfair Display", "Palatino Linotype", Georgia, serif !important;
+}
+#slide-902-layer-4 {
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif !important;
+}
 @media (min-width: 768px) {
   #slide-902-layer-2 .hero-title-prefix {
-    font-size: 0.72em !important;
-    font-weight: 500 !important;
-    letter-spacing: 0.4px !important;
+    font-size: 0.65em !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.8px !important;
     opacity: 0.94;
   }
 }
@@ -1250,5 +1259,24 @@ html, body {
   background: var(--header-gold, #c28e2b) !important;
   color: #0e0b07 !important;
   box-shadow: 0 4px 12px rgba(194, 142, 43, 0.28) !important;
+}
+
+/* Override unloaded legacy template font fallbacks across headings & UI controls */
+body,
+p,
+button,
+input,
+select,
+textarea,
+.site-button,
+.site-button-secondry,
+.btn,
+.legal-section-title,
+.legal-section-text,
+.legal-section-list li {
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif !important;
+}
+h1, h2, .about-intro-header h3, .b2-benefits-title, .b2-gallery-title {
+  font-family: "Playfair Display", "Palatino Linotype", Georgia, serif !important;
 }
 

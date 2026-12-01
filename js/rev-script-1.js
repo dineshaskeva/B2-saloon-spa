@@ -10,7 +10,7 @@
 						jsFileLocation: "revolution/js/",
 						sliderLayout: "auto",
 						dottedOverlay: "none",
-						delay: 10000,
+						delay: 20000,
 						navigation: {
 							keyboardNavigation: "off",
 							keyboard_direction: "horizontal",

@@ -17,6 +17,7 @@
 
     <!-- MOBILE SPECIFIC -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preload" as="image" href="assets/images/home%201.jpeg" fetchpriority="high">
 
     <!-- BOOTSTRAP STYLE SHEET -->
     <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
@@ -46,8 +47,9 @@
     <!-- REVOLUTION NAVIGATION STYLE -->
     <link rel="stylesheet" type="text/css" href="plugins/revolution/revolution/css/navigation.css">
 
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&amp;family=Poppins:wght@300;400;500;600;700;800&amp;display=swap"
+    <!-- Google Fonts & Hero Preload -->
+    <link rel="preload" as="image" href="assets/images/home%201.jpeg">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Playfair+Display:wght@600;700;800&amp;family=Poppins:wght@300;400;500;600;700;800&amp;display=swap"
         rel="stylesheet">
     <style>
         @media (max-width: 991px) {
@@ -117,7 +119,7 @@
                         <!-- ETRA Nav -->
 
                         <!-- Contact Nav -->
-                        <div class="contact-slide-hide " style="background-image:url(images/background/bg-5.png)">
+                        <div class="contact-slide-hide " style="background-color: #0e0b07;">
                             <div class="contact-nav">
                                 <a href="javascript:void(0)" class="contact_close">&times;</a>
                                 <div class="contact-nav-form p-a30">
@@ -211,114 +213,95 @@
         <!-- CONTENT START -->
         <div class="page-content">
             <!-- SLIDER START -->
-            <div id="welcome_wrapper" class="rev_slider_wrapper fullscreen-container" data-alias="goodnews-header"
-                data-source="gallery" style="background:transparent;padding:0px;">
-                <div id="welcome" class="rev_slider fullscreenbanner" style="display:none;" data-version="5.4.3.1">
-                    <ul id="home">
-                        <!-- SLIDE 1 (HOME 1) -->
-                        <li data-index="rs-901" data-transition="fade" data-slotamount="default" data-hideafterloop="0"
-                            data-hideslideonmobile="off" data-easein="default" data-easeout="default"
-                            data-masterspeed="900" data-delay="10000" data-thumb="" data-rotate="0"
-                            data-fstransition="fade" data-fsmasterspeed="400" data-fsslotamount="7"
-                            data-saveperformance="off" data-title="Slide 1">
-                            <!-- MAIN IMAGE -->
-                            <img src="assets/images/home%201.jpeg" alt="B2 Family Salon & Spa" data-bgposition="center 10%" data-bgfit="cover" data-bgparallax="off" class="rev-slidebg" data-no-retina>
-                            <!-- OVERLAY -->
-                            <div class="tp-caption tp-shape tp-shapewrapper" id="slide-901-layer-0"
-                                data-x="['center','center','center','center']" data-hoffset="['0','0','0','0']"
-                                data-y="['middle','middle','middle','middle']" data-voffset="['0','0','0','0']"
-                                data-width="full" data-height="full" data-whitespace="nowrap" data-type="shape"
-                                data-basealign="slide" data-responsive_offset="off" data-responsive="off"
-                                data-frames='[{"from":"opacity:0;","speed":600,"to":"o:1;","delay":0,"ease":"Power4.easeOut"},{"delay":"wait","speed":600,"to":"opacity:0;","ease":"Power4.easeOut"}]'
-                                style="z-index: 1;background: linear-gradient(90deg, rgba(12, 9, 6, 0.78) 0%, rgba(12, 9, 6, 0.48) 52%, rgba(12, 9, 6, 0.14) 100%);border-width:0px;">
-                            </div>
-                        </li>
-
-                        <!-- SLIDE 2 (HOME 2) -->
-                        <li data-index="rs-902" data-transition="fade" data-slotamount="default" data-hideafterloop="0"
-                            data-hideslideonmobile="off" data-easein="default" data-easeout="default"
-                            data-masterspeed="900" data-delay="10000" data-thumb="" data-rotate="0"
-                            data-saveperformance="off" data-title="Slide 2">
-                            <!-- MAIN IMAGE -->
-                            <img src="assets/images/Home%202.jpeg" alt="B2 Family Salon & Spa" data-bgposition="center 10%" data-bgfit="cover" data-bgparallax="off" class="rev-slidebg" data-no-retina>
-                            <!-- OVERLAY -->
-                            <div class="tp-caption tp-shape tp-shapewrapper" id="slide-902-layer-0"
-                                data-x="['center','center','center','center']" data-hoffset="['0','0','0','0']"
-                                data-y="['middle','middle','middle','middle']" data-voffset="['0','0','0','0']"
-                                data-width="full" data-height="full" data-whitespace="nowrap" data-type="shape"
-                                data-basealign="slide" data-responsive_offset="off" data-responsive="off"
-                                data-frames='[{"from":"opacity:0;","speed":600,"to":"o:1;","delay":0,"ease":"Power4.easeOut"},{"delay":"wait","speed":600,"to":"opacity:0;","ease":"Power4.easeOut"}]'
-                                style="z-index: 1;background: linear-gradient(90deg, rgba(12, 9, 6, 0.78) 0%, rgba(12, 9, 6, 0.48) 52%, rgba(12, 9, 6, 0.14) 100%);border-width:0px;">
-                            </div>
-                        </li>
-
-                        <!-- SLIDE 3 (HOME 3) -->
-                        <li data-index="rs-903" data-transition="fade" data-slotamount="default" data-hideafterloop="0"
-                            data-hideslideonmobile="off" data-easein="default" data-easeout="default"
-                            data-masterspeed="900" data-delay="10000" data-thumb="" data-rotate="0"
-                            data-saveperformance="off" data-title="Slide 3">
-                            <!-- MAIN IMAGE -->
-                            <img src="assets/images/Home%203.jpeg" alt="B2 Family Salon & Spa" data-bgposition="center 10%" data-bgfit="cover" data-bgparallax="off" class="rev-slidebg" data-no-retina>
-                            <!-- OVERLAY -->
-                            <div class="tp-caption tp-shape tp-shapewrapper" id="slide-903-layer-0"
-                                data-x="['center','center','center','center']" data-hoffset="['0','0','0','0']"
-                                data-y="['middle','middle','middle','middle']" data-voffset="['0','0','0','0']"
-                                data-width="full" data-height="full" data-whitespace="nowrap" data-type="shape"
-                                data-basealign="slide" data-responsive_offset="off" data-responsive="off"
-                                data-frames='[{"from":"opacity:0;","speed":600,"to":"o:1;","delay":0,"ease":"Power4.easeOut"},{"delay":"wait","speed":600,"to":"opacity:0;","ease":"Power4.easeOut"}]'
-                                style="z-index: 1;background: linear-gradient(90deg, rgba(12, 9, 6, 0.78) 0%, rgba(12, 9, 6, 0.48) 52%, rgba(12, 9, 6, 0.14) 100%);border-width:0px;">
-                            </div>
-                        </li>
-                    </ul>
-
-                    <!-- STATIC HERO TITLE & SUBTITLE (Stays visible across 10s slide transitions) -->
-                    <div class="tp-static-layers">
-                        <div class="tp-caption tp-resizeme tp-static-layer hero-title-layer" id="slide-902-layer-2"
-                            data-x="['left','left','left','left']" data-hoffset="['50','50','35','24']"
-                            data-y="['top','top','top','top']" data-voffset="['235','225','190','185']"
-                            data-fontsize="['46','40','34','26']" data-lineheight="['56','48','42','34']"
-                            data-width="['620','540','480','680']" data-height="['none','none','none','none']"
-                            data-whitespace="['normal','normal','normal','normal']" data-type="text"
-                            data-responsive_offset="on" data-startslide="0" data-endslide="2"
-                            data-frames='[{"delay":"+300","speed":1000,"frame":"0","from":"opacity:0;y:20px;","to":"o:1;y:0;","ease":"Power4.easeOut"},{"delay":"wait","speed":300,"frame":"999","to":"opacity:0;","ease":"Power3.easeInOut"}]'
-                            data-textAlign="['left','left','left','left']" data-paddingtop="[5,5,5,5]"
-                            data-paddingright="[0,0,0,0]" data-paddingbottom="[0,0,0,0]"
-                            data-paddingleft="[0,0,0,0]" style="z-index: 13;
-                                white-space: normal;
-                                color:#ffffff !important;
-                                text-shadow: 0 4px 20px rgba(0, 0, 0, 0.7);
-                                border-width:0px;font-family: 'Playfair Display', 'Palatino Linotype', Georgia, serif; text-transform:none; font-weight: 700; letter-spacing: -0.3px;">
-                            <div><span class="hero-title-prefix">Welcome to <br></span><span class="hero-title-brand" style="color: #f3c262;">B2 Family Salon &amp; Spa</span></div>
-                        </div>
-
-                        <div class="tp-caption tp-resizeme tp-static-layer hero-subtitle-layer" id="slide-902-layer-4"
-                            data-x="['left','left','left','left']" data-hoffset="['50','50','35','24']"
-                            data-y="['top','top','top','top']" data-voffset="['350','324','275','285']"
-                            data-fontsize="['16','15','14','13']" data-lineheight="['24','23','21','19']"
-                            data-width="['520','480','440','660']" data-height="['none','none','none','none']"
-                            data-whitespace="['normal','normal','normal','normal']" data-type="text"
-                            data-responsive_offset="on" data-startslide="0" data-endslide="2"
-                            data-frames='[{"delay":"+500","speed":1000,"frame":"0","from":"opacity:0;y:16px;","to":"o:1;y:0;","ease":"Power4.easeOut"},{"delay":"wait","speed":300,"frame":"999","to":"opacity:0;","ease":"Power3.easeInOut"}]'
-                            data-textAlign="['left','left','left','left']" data-paddingtop="[5,5,5,5]"
-                            data-paddingright="[0,0,0,0]" data-paddingbottom="[0,0,0,0]"
-                            data-paddingleft="[0,0,0,0]" style="z-index: 13;
-                                white-space: normal;
-                                font-weight: 400;
-                                color:#f5f0e6 !important;
-                                text-shadow: 0 2px 12px rgba(0, 0, 0, 0.75);
-                                border-width:0px;font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;">
-                            Personalized hair care, beauty, and relaxing spa wellness in Madurai.
-                        </div>
-                    </div>
-                    <div class="tp-bannertimer tp-bottom" style="visibility: hidden !important;"></div>
-                </div>
+            <section id="home" class="b2-hero-section" aria-label="B2 Family Salon and Spa Hero">
                 <style>
+                    .b2-hero-section {
+                        position: relative;
+                        width: 100%;
+                        aspect-ratio: 16 / 9;
+                        min-height: 520px;
+                        max-height: 780px;
+                        overflow: hidden;
+                        background-color: #0e0b07;
+                    }
+                    .b2-hero-slides {
+                        position: absolute;
+                        inset: 0;
+                    }
+                    .b2-hero-slide {
+                        position: absolute;
+                        inset: 0;
+                        opacity: 0;
+                        transition: opacity 0.85s ease-in-out;
+                        z-index: 1;
+                    }
+                    .b2-hero-slide.is-active {
+                        opacity: 1;
+                        z-index: 2;
+                    }
+                    .b2-hero-slide img {
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                        object-position: center center;
+                        display: block;
+                    }
+                    .b2-hero-overlay {
+                        position: absolute;
+                        inset: 0;
+                        z-index: 3;
+                        background: linear-gradient(90deg, rgba(12, 9, 6, 0.78) 0%, rgba(12, 9, 6, 0.45) 52%, rgba(12, 9, 6, 0.10) 100%);
+                        pointer-events: none;
+                    }
+                    .b2-hero-content-wrap {
+                        position: relative;
+                        z-index: 5;
+                        height: 100%;
+                        display: flex;
+                        align-items: center;
+                    }
+                    .b2-hero-text-box {
+                        max-width: 720px;
+                        padding: 0 15px 24px 0;
+                    }
+                    .b2-hero-title {
+                        margin: 0 0 14px 0;
+                        line-height: 1.18;
+                        text-shadow: 0 4px 20px rgba(0, 0, 0, 0.72);
+                    }
+                    .b2-hero-prefix {
+                        display: block;
+                        font-family: "Poppins", "Segoe UI", Arial, sans-serif !important;
+                        font-size: clamp(24px, 2.7vw, 38px);
+                        font-weight: 600;
+                        color: #ffffff;
+                        letter-spacing: 0.4px;
+                        margin-bottom: 4px;
+                    }
+                    .b2-hero-brand {
+                        display: block;
+                        font-family: "Montserrat", "Poppins", "Segoe UI", Arial, sans-serif !important;
+                        font-size: clamp(30px, 4.1vw, 56px);
+                        font-weight: 800;
+                        color: #f3c262;
+                        letter-spacing: -0.5px;
+                    }
+                    .b2-hero-subtitle {
+                        margin: 0;
+                        max-width: 560px;
+                        font-family: "Poppins", "Segoe UI", Arial, sans-serif !important;
+                        font-size: clamp(14px, 1.3vw, 18.5px);
+                        font-weight: 400;
+                        line-height: 1.6;
+                        color: #f5f0e6;
+                        text-shadow: 0 2px 12px rgba(0, 0, 0, 0.78);
+                    }
                     .b2-hero-dots {
                         position: absolute;
                         left: 50%;
                         bottom: 22px;
                         transform: translateX(-50%);
-                        z-index: 35;
+                        z-index: 10;
                         display: inline-flex;
                         align-items: center;
                         gap: 10px;
@@ -345,7 +328,24 @@
                         width: 28px;
                         background-color: #f3c262;
                     }
+                    @media (max-width: 991px) {
+                        .b2-hero-section {
+                            aspect-ratio: auto;
+                            height: 520px;
+                            min-height: 460px;
+                        }
+                    }
                     @media (max-width: 767px) {
+                        .b2-hero-section {
+                            height: 500px;
+                            min-height: 480px;
+                        }
+                        .b2-hero-slide img {
+                            object-position: center 20%;
+                        }
+                        .b2-hero-text-box {
+                            padding: 0 12px 26px 0;
+                        }
                         .b2-hero-dots {
                             bottom: 14px;
                             padding: 6px 12px;
@@ -360,52 +360,73 @@
                         }
                     }
                 </style>
-                <div id="b2HeroDots" class="b2-hero-dots" aria-label="Home banner slide navigation">
-                    <button type="button" class="b2-hero-dot is-active" data-slide="1" aria-label="Show Home banner 1" aria-pressed="true"></button>
-                    <button type="button" class="b2-hero-dot" data-slide="2" aria-label="Show Home banner 2" aria-pressed="false"></button>
-                    <button type="button" class="b2-hero-dot" data-slide="3" aria-label="Show Home banner 3" aria-pressed="false"></button>
+
+                <div id="b2HeroSlides" class="b2-hero-slides">
+                    <div class="b2-hero-slide is-active">
+                        <img src="assets/images/home%201.jpeg" alt="B2 Family Salon &amp; Spa Madurai" fetchpriority="high" decoding="sync">
+                    </div>
+                    <div class="b2-hero-slide">
+                        <img src="assets/images/Home%202.jpeg" alt="B2 Family Salon &amp; Spa Wellness Therapy" decoding="async">
+                    </div>
+                    <div class="b2-hero-slide">
+                        <img src="assets/images/Home%203.jpeg" alt="B2 Family Salon &amp; Spa Interior" decoding="async">
+                    </div>
                 </div>
+                <div class="b2-hero-overlay" aria-hidden="true"></div>
+
+                <div class="container b2-hero-content-wrap">
+                    <div class="b2-hero-text-box">
+                        <h1 class="b2-hero-title">
+                            <span class="b2-hero-prefix">Welcome to</span>
+                            <span class="b2-hero-brand">B2 Family Salon &amp; Spa</span>
+                        </h1>
+                        <p class="b2-hero-subtitle">
+                            Personalized hair care, beauty, and relaxing spa wellness in Madurai.
+                        </p>
+                    </div>
+                </div>
+
+                <div id="b2HeroDots" class="b2-hero-dots" aria-label="Home banner slide navigation">
+                    <button type="button" class="b2-hero-dot is-active" data-slide="0" aria-label="Show Home banner 1" aria-pressed="true"></button>
+                    <button type="button" class="b2-hero-dot" data-slide="1" aria-label="Show Home banner 2" aria-pressed="false"></button>
+                    <button type="button" class="b2-hero-dot" data-slide="2" aria-label="Show Home banner 3" aria-pressed="false"></button>
+                </div>
+
                 <script>
                     (function () {
-                        var dotsWrap = document.getElementById("b2HeroDots");
-                        if (!dotsWrap) return;
-                        var dots = dotsWrap.querySelectorAll(".b2-hero-dot");
+                        var slides = document.querySelectorAll("#b2HeroSlides .b2-hero-slide");
+                        var dots = document.querySelectorAll("#b2HeroDots .b2-hero-dot");
+                        if (!slides.length || !dots.length) return;
 
-                        function setHeroDot(slideNum) {
-                            dots.forEach(function (dot) {
-                                var active = Number(dot.getAttribute("data-slide")) === slideNum;
-                                dot.classList.toggle("is-active", active);
-                                dot.setAttribute("aria-pressed", active ? "true" : "false");
+                        var current = 0;
+                        var timer = null;
+
+                        function showSlide(idx) {
+                            current = ((idx % slides.length) + slides.length) % slides.length;
+                            slides.forEach(function (s, i) { s.classList.toggle("is-active", i === current); });
+                            dots.forEach(function (d, i) {
+                                var active = i === current;
+                                d.classList.toggle("is-active", active);
+                                d.setAttribute("aria-pressed", active ? "true" : "false");
                             });
+                        }
+
+                        function startCycle() {
+                            if (timer) clearInterval(timer);
+                            timer = setInterval(function () { showSlide(current + 1); }, 10000);
                         }
 
                         dots.forEach(function (dot) {
                             dot.addEventListener("click", function () {
-                                var idx = Number(dot.getAttribute("data-slide"));
-                                setHeroDot(idx);
-                                if (window.jQuery && jQuery("#welcome").length && typeof jQuery("#welcome").revshowslide === "function") {
-                                    jQuery("#welcome").revshowslide(idx);
-                                }
+                                showSlide(Number(dot.getAttribute("data-slide")));
+                                startCycle();
                             });
                         });
 
-                        function bindSliderEvents() {
-                            if (!window.jQuery || !jQuery("#welcome").length) return;
-                            jQuery("#welcome").on("revolution.slide.onchange", function (e, data) {
-                                if (data && typeof data.slideIndex === "number") {
-                                    setHeroDot(data.slideIndex);
-                                }
-                            });
-                        }
-
-                        if (document.readyState === "loading") {
-                            document.addEventListener("DOMContentLoaded", bindSliderEvents);
-                        } else {
-                            bindSliderEvents();
-                        }
+                        startCycle();
                     })();
                 </script>
-            </div>
+            </section>
             <!-- SLIDER END -->
 
             <!-- ABOUT COMPANY START -->
@@ -451,6 +472,7 @@
                                 margin-bottom: 16px;
                                 line-height: 1.25;
                                 letter-spacing: -0.3px;
+                                font-family: 'Playfair Display', 'Palatino Linotype', Georgia, serif !important;
                             }
                             .about-lead-desc {
                                 color: #4a4238;
@@ -458,7 +480,7 @@
                                 line-height: 26px;
                                 text-align: center;
                                 margin-bottom: 12px;
-                                font-family: 'bhomesIvyEpicFont', serif;
+                                font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
                             }
                             .about-lead-desc:last-of-type {
                                 margin-bottom: 0;
@@ -517,7 +539,7 @@
                                 font-size: 18px;
                                 font-weight: 600;
                                 margin: 0;
-                                font-family: 'bhomesIvyEpicFont', serif;
+                                font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
                                 letter-spacing: -0.2px;
                             }
                             .about-card-desc {
@@ -526,7 +548,7 @@
                                 line-height: 22px;
                                 margin-bottom: 14px;
                                 text-align: left;
-                                font-family: 'bhomesIvyEpicFont', serif;
+                                font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
                             }
                             .about-card-bullets {
                                 list-style: none;
@@ -542,7 +564,7 @@
                                 color: #3d362f;
                                 font-size: 13px;
                                 line-height: 20px;
-                                font-family: 'bhomesIvyEpicFont', serif;
+                                font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
                                 text-align: left;
                             }
                             .about-card-bullets li::before {
@@ -975,6 +997,7 @@
                         display: grid;
                         grid-template-columns: repeat(3, minmax(0, 1fr));
                         gap: 28px;
+                        align-items: stretch;
                     }
                     .b2-service-card {
                         background: #ffffff;
@@ -984,6 +1007,7 @@
                         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
                         display: flex;
                         flex-direction: column;
+                        height: 100%;
                         transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
                     }
                     .b2-service-card:hover {
@@ -1060,6 +1084,7 @@
                         padding: 0;
                         margin: 0 0 20px 0;
                         border-bottom: 1px dashed rgba(0, 0, 0, 0.12);
+                        flex: 1 1 auto;
                     }
                     .b2-service-list li {
                         display: flex;
@@ -2239,7 +2264,7 @@
                     .b2-review-card {
                         flex: 0 0 auto;
                         width: 390px;
-                        min-height: 210px;
+                        min-height: 175px;
                         background: #ffffff;
                         border: 1px solid rgba(0, 0, 0, 0.08);
                         border-radius: 12px;
@@ -2247,7 +2272,7 @@
                         box-shadow: 0 6px 20px rgba(24, 18, 12, 0.05);
                         display: flex;
                         flex-direction: column;
-                        justify-content: space-between;
+                        justify-content: flex-start;
                         transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
                     }
                     .b2-review-card:hover {
@@ -2259,15 +2284,27 @@
                         display: flex;
                         align-items: center;
                         gap: 14px;
-                        margin-bottom: 14px;
+                        margin-bottom: 12px;
                     }
                     .b2-review-avatar {
                         width: 44px;
                         height: 44px;
-                        border-radius: 8px;
+                        border-radius: 50%;
                         overflow: hidden;
                         flex-shrink: 0;
-                        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.10);
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        border: 1px solid rgba(194, 142, 43, 0.35);
+                        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+                    }
+                    .b2-review-avatar--man {
+                        background: linear-gradient(135deg, #fdf3e4 0%, #f5dfb8 100%);
+                        color: #9e6e1a;
+                    }
+                    .b2-review-avatar--woman {
+                        background: linear-gradient(135deg, #fdf0ee 0%, #f7d6cf 100%);
+                        color: #a15249;
                     }
                     .b2-review-name {
                         font-family: "Poppins", sans-serif;
@@ -2282,17 +2319,8 @@
                         font-size: 13.8px;
                         font-weight: 400;
                         color: #202020;
-                        line-height: 1.6;
-                        margin: 0 0 16px 0;
-                        flex: 1;
-                    }
-                    .b2-review-date {
-                        font-family: "Poppins", sans-serif;
-                        font-size: 12px;
-                        font-weight: 400;
-                        color: #777777;
+                        line-height: 1.65;
                         margin: 0;
-                        letter-spacing: 0.1px;
                     }
                     @media (max-width: 767px) {
                         .b2-testimonials-section {
@@ -2374,42 +2402,39 @@
 
                 <script>
                     (function () {
+                        var manIcon = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-3.5 3.1-6 7-6s7 2.5 7 6"/><path d="M9 5.5c1-.8 2.5-1.2 4-1 1.2.2 2 .9 2.5 1.8"/></svg>';
+                        var womanIcon = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.8"/><path d="M7.5 12c-.8-2.2-.5-6.2 4.5-6.5s5.3 4.3 4.5 6.5"/><path d="M5 20c0-3.3 3.1-5.5 7-5.5s7 2.2 7 5.5"/></svg>';
+
                         var reviews = [
                             {
                                 name: "asan",
-                                quote: "My visit to B2 Family Salon & Spa was fantastic! The atmosphere was welcoming, and the staff were incredibly skilled. I took advantage of...",
-                                date: "04:19 PM \u2022 25 Sept, 2025",
-                                avatarSvg: '<svg width="44" height="44" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg"><linearGradient id="av1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#6b93b8"/><stop offset="65%" stop-color="#d8a882"/><stop offset="100%" stop-color="#3c4c5e"/></linearGradient><rect width="44" height="44" fill="url(#av1)"/><path d="M0 32 L14 20 L25 29 L33 22 L44 33 L44 44 L0 44 Z" fill="#2c3e50"/><path d="M16 25 H28 V37 H16 Z" fill="#8b4d2b"/><path d="M14 25 L22 18 L30 25 Z" fill="#e7eef5"/><rect x="20" y="29" width="4" height="5" fill="#ffd479"/></svg>'
+                                gender: "man",
+                                quote: "My visit to B2 Family Salon & Spa was fantastic! The atmosphere was welcoming, and the staff were incredibly skilled. I took advantage of..."
                             },
                             {
                                 name: "venkat",
-                                quote: "B2 Family Salon & Spa is a gem in the realm of beauty and personal care services! The staff is incredibly professional, ensuring a warm and...",
-                                date: "01:47 PM \u2022 15 Nov, 2025",
-                                avatarSvg: '<svg width="44" height="44" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg"><linearGradient id="av2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d97a4a"/><stop offset="60%" stop-color="#f7c86a"/><stop offset="100%" stop-color="#5d7e42"/></linearGradient><rect width="44" height="44" fill="url(#av2)"/><circle cx="22" cy="18" r="6" fill="#fff0b8"/><path d="M0 28 Q14 22 26 29 T44 27 L44 44 L0 44 Z" fill="#4f6d3a"/><path d="M0 34 Q18 28 32 36 T44 34 L44 44 L0 44 Z" fill="#324724"/></svg>'
+                                gender: "man",
+                                quote: "B2 Family Salon & Spa is a gem in the realm of beauty and personal care services! The staff is incredibly professional, ensuring a warm and..."
                             },
                             {
                                 name: "Just Dial",
-                                quote: "I recently visited B2 Family Salon & Spa and was thoroughly impressed! The experienced staff provided exceptional beauty and personal care services...",
-                                date: "04:08 PM \u2022 25 Sept, 2025",
-                                avatarSvg: '<svg width="44" height="44" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg"><rect width="44" height="44" fill="#d8d8d8"/><rect x="0" y="0" width="44" height="44" fill="#4a4a4a" opacity="0.25"/><circle cx="22" cy="16" r="6.5" fill="#2c2c2c"/><path d="M11 40 C12 29, 32 29, 33 40 Z" fill="#222222"/></svg>'
+                                gender: "man",
+                                quote: "I recently visited B2 Family Salon & Spa and was thoroughly impressed! The experienced staff provided exceptional beauty and personal care services..."
                             },
                             {
                                 name: "ashwin kumar",
-                                quote: "B2 Family Salon & Spa has great offers! They have discounts on haircuts and special deals for families. The staff is friendly and makes you feel...",
-                                date: "02:58 PM \u2022 23 Sept, 2025",
-                                avatarSvg: '<svg width="44" height="44" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg"><linearGradient id="av4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f5d1a1"/><stop offset="100%" stop-color="#d67f36"/></linearGradient><rect width="44" height="44" fill="url(#av4)"/><path d="M0 25 Q18 14 34 26 L44 22 L44 44 L0 44 Z" fill="#bf6422"/><path d="M0 32 Q20 24 44 36 L44 44 L0 44 Z" fill="#924414"/></svg>'
+                                gender: "man",
+                                quote: "B2 Family Salon & Spa has great offers! They have discounts on haircuts and special deals for families. The staff is friendly and makes you feel..."
                             },
                             {
                                 name: "Manikandan",
-                                quote: "B2 Family Salon & Spa is truly a gem in the beauty and personal care scene! The staff is not only skilled but also incredibly friendly, making you...",
-                                date: "05:42 PM \u2022 16 Sept, 2025",
-                                avatarSvg: '<svg width="44" height="44" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg"><linearGradient id="av5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#7ec4eb"/><stop offset="60%" stop-color="#b7e4f7"/><stop offset="100%" stop-color="#3a7ca5"/></linearGradient><rect width="44" height="44" fill="url(#av5)"/><path d="M0 26 Q14 20 24 27 L44 24 L44 44 L0 44 Z" fill="#4f9347"/><path d="M18 44 Q22 30 28 24 Q25 32 30 44 Z" fill="#2e6f9e"/></svg>'
+                                gender: "man",
+                                quote: "B2 Family Salon & Spa is truly a gem in the beauty and personal care scene! The staff is not only skilled but also incredibly friendly, making you..."
                             },
                             {
                                 name: "Sakthi",
-                                quote: "I love B2 Family Salon & Spa! They have great offers that help me save money. The prices are very reasonable, so I can enjoy my beauty treatments...",
-                                date: "02:06 PM \u2022 16 Sept, 2025",
-                                avatarSvg: '<svg width="44" height="44" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg"><linearGradient id="av6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#90bde0"/><stop offset="55%" stop-color="#dbeaf6"/><stop offset="100%" stop-color="#d7b892"/></linearGradient><rect width="44" height="44" fill="url(#av6)"/><path d="M12 28 L17 13 L23 13 L27 28 Z" fill="#b47b52"/><path d="M0 30 Q22 25 44 31 L44 44 L0 44 Z" fill="#cfa97d"/></svg>'
+                                gender: "woman",
+                                quote: "I love B2 Family Salon & Spa! They have great offers that help me save money. The prices are very reasonable, so I can enjoy my beauty treatments..."
                             }
                         ];
 
@@ -2421,17 +2446,15 @@
                                 var card = document.createElement("article");
                                 card.className = "b2-review-card";
                                 card.innerHTML =
-                                    '<div>' +
-                                        '<div class="b2-review-head">' +
-                                            '<div class="b2-review-avatar" aria-hidden="true">' + r.avatarSvg + '</div>' +
-                                            '<h3 class="b2-review-name"></h3>' +
+                                    '<div class="b2-review-head">' +
+                                        '<div class="b2-review-avatar b2-review-avatar--' + r.gender + '" aria-hidden="true">' +
+                                            (r.gender === "woman" ? womanIcon : manIcon) +
                                         '</div>' +
-                                        '<p class="b2-review-text"></p>' +
+                                        '<h3 class="b2-review-name"></h3>' +
                                     '</div>' +
-                                    '<p class="b2-review-date"></p>';
+                                    '<p class="b2-review-text"></p>';
                                 card.querySelector(".b2-review-name").textContent = r.name;
                                 card.querySelector(".b2-review-text").textContent = r.quote;
-                                card.querySelector(".b2-review-date").textContent = r.date;
                                 group.appendChild(card);
                             });
                             return group;
@@ -2739,12 +2762,18 @@
                     }
                     @media (max-width: 991px) {
                         .b2-footer-brand-bar {
-                            flex-direction: column;
-                            align-items: flex-start;
+                            flex-direction: row;
+                            align-items: center;
+                            justify-content: space-between;
                             gap: 18px;
                         }
+                        .b2-footer-logo-link {
+                            flex-shrink: 0;
+                        }
                         .b2-footer-nav {
-                            gap: 16px 22px;
+                            flex: 1;
+                            justify-content: flex-end;
+                            gap: 12px 20px;
                         }
                         .b2-footer-grid {
                             grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2759,14 +2788,22 @@
                             padding: 36px 0 34px 0;
                         }
                         .b2-footer-brand-bar {
+                            gap: 14px;
                             padding-bottom: 22px;
                             margin-bottom: 24px;
                         }
+                        .b2-footer-logo-link {
+                            padding: 4px 8px;
+                        }
+                        .b2-footer-logo-img {
+                            height: 46px;
+                        }
                         .b2-footer-nav {
-                            gap: 12px 18px;
+                            gap: 8px 14px;
                         }
                         .b2-footer-nav a {
-                            font-size: 12px;
+                            font-size: 11px;
+                            letter-spacing: 0.6px;
                         }
                         .b2-footer-grid {
                             grid-template-columns: 1fr;
@@ -3171,14 +3208,6 @@
         <script src="js/jquery.bgscroll.js"></script><!-- BACKGROUND SCROLL -->
         <script src="js/switcher.js"></script>
         <!-- SWITCHER FUCTIONS  -->
-        <!-- REVOLUTION JS FILES -->
-
-        <script src="plugins/revolution/revolution/js/jquery.themepunch.tools.min.js"></script>
-        <script src="plugins/revolution/revolution/js/jquery.themepunch.revolution.min.js"></script>
-
-        <script src="plugins/revolution/revolution/js/extensions/revolution-plugin.js"></script>
-
-        <script src="js/rev-script-1.js"></script>
         <!-- GSAP & ScrollTrigger CDN (No NPM) -->
         <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
